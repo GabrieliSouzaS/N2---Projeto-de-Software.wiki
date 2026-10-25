@@ -3,8 +3,14 @@
 #Integrantes: Gabrieli Souza Santos RA: 10732702 José Maike Ferreira Ferro RA: 10732694
 
 #Diagrama de Sequência: 
+Versão anterior às correções:
 [DiagramaDeSequencia.pdf](https://github.com/user-attachments/files/33686819/DiagramaDeSequencia.pdf)
 
+Versão Corrigida:
+
 #Diagrama de Classes: 
+Versão anterior às correções:
 [DiagramaDeClasses.pdf](https://github.com/user-attachments/files/33686816/DiagramaDeClasses.pdf)
+
+Versão Corrigida
  
