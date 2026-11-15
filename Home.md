@@ -21,5 +21,4 @@ Checklist:
 
 #Link Para Vídeo Explicativo:
 https://youtu.be/NuHi9J-ejy8  
-
-
+(Obs: Como o vídeo ficou muito grande para anexar diretamente na Wiki, optamos por publicar no YouTube e incluir o link aqui para facilitar o acesso.)
