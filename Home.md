@@ -15,9 +15,10 @@
 
 * Versão Corrigida Diagrama de Classe:
 [corrigidoDiagramaDeClasses.pdf](https://github.com/user-attachments/files/33918719/corrigidoDiagramaDeClasses.pdf)
-
-
+ 
 Checklist: 
 [Checklist_Autoavaliacao_Assinar_Plano_Preenchido (1).pdf](https://github.com/user-attachments/files/33918807/Checklist_Autoavaliacao_Assinar_Plano_Preenchido.1.pdf)
+
+#Video Explicativo: 
 
 
