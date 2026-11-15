@@ -19,6 +19,7 @@
 Checklist: 
 [Checklist_Autoavaliacao_Assinar_Plano_Preenchido (1).pdf](https://github.com/user-attachments/files/33918807/Checklist_Autoavaliacao_Assinar_Plano_Preenchido.1.pdf)
 
-#Video Explicativo: 
+#Link Para Vídeo Explicativo:
+https://youtu.be/NuHi9J-ejy8  
 
 
